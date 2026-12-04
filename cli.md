@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-09-19"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -14,10 +14,10 @@ content-type: cli-docs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# {{site.data.keyword.dns_short}} CLI reference
+# {{site.data.keyword.dns_full_notm}} CLI reference
 {: #dns-services-cli-commands}
 
-Follow these instructions to use the {{site.data.keyword.dns_full}} command line interface (CLI).
+Learn how to manage your {{site.data.keyword.dns_full}} instances and resources by using the {{site.data.keyword.cloud_notm}} CLI plug-in, including how to install it and use its commands.
 {: shortdesc}
 
 ## Before you begin

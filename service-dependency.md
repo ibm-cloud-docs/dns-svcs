@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -13,11 +13,13 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Service dependency map for IBM Cloud DNS Services
+# Understanding service dependencies for {{site.data.keyword.dns_full_notm}}
 {: #service-dependencies}
 
-If a service depends on other {{site.data.keyword.cloud_notm}} services, there can be impacts if any of the dependent services are having issues. The dependency severity indicates the impact to the service when the dependency is down.
+Learn which services {{site.data.keyword.dns_full}} depends on, how the severity of each dependency affects the service when it is down, and where dependencies deploy.
 {: shortdesc}
+
+If a service depends on other {{site.data.keyword.cloud_notm}} services, there can be impacts if any of the dependent services are having issues.
 
 Critical
 :   When the the dependency is down, the service is down.

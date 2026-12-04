@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2019, 2025
-lastupdated: "2025-02-20"
+  years: 2019, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Quotas and service limits for DNS services
+# Quotas and service limits for {{site.data.keyword.dns_full_notm}}
 {: #dns-quotas-service-limits}
 
-This section lists the quotas and service limits for DNS services.
+Review the default quotas and service limits for {{site.data.keyword.dns_full}}, including custom resolver profile limits, and learn how to request a quota increase.
 {: shortdesc}
 
 ## Quotas for DNS services

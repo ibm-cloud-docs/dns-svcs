@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-08-17"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,11 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing access with IAM for {{site.data.keyword.dns_full_notm}}
+# Managing IAM access for {{site.data.keyword.dns_full_notm}}
 {: #iam}
 
-{{site.data.keyword.dns_full}} leverages IAM to perform authorization and Authentication.
+Learn how to control access to {{site.data.keyword.dns_full}} by using IAM platform and service access roles, and how to manage permitted network (VPC) access.
+{: shortdesc}
 
 Access to {{site.data.keyword.dns_short}} instances for users in your account is controlled by {{site.data.keyword.cloud_notm}} Identity and Access Management (IAM). Every user that accesses the {{site.data.keyword.dns_short}} in your account must be assigned an access policy with an IAM role defined. The policy determines what actions a user can perform within the context of the service or instance that you select. The allowable actions are customized and defined by the {{site.data.keyword.cloud_notm}} service as operations that are allowed to be performed on the service. The actions are then mapped to IAM user roles.
 

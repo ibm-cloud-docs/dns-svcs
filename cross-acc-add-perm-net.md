@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2022, 2025
-lastupdated: "2025-05-08"
+  years: 2022, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Adding a permitted network to a linked zone
+# Adding a permitted network to a linked zone in {{site.data.keyword.dns_short}}
 {: #add-permit-network-linked}
 
-Add a permitted network to your linked zone by using the UI, CLI, or API.
+Learn how to add a permitted network to a linked zone in {{site.data.keyword.dns_full}} by using the UI, CLI, or API. Follow the steps for your preferred interface.
 {: shortdesc}
 
 ## Adding a permitted network in the console

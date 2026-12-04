@@ -15,15 +15,18 @@ toc:
       id: learn
       topics:
       - getting-started.md
-      - overview.md
-      - dns-concepts.md
+      - topic: overview.md
+        navtitle: Understanding DNS Services
+      - topic: dns-concepts.md
+        navtitle: Understanding DNS concepts
       - topicgroup:
           label: Related links
           topics:
           - link:
               label: Getting started with Virtual Private Cloud (VPC)
               href: https://{DomainName}/docs/vpc?topic=vpc-getting-started
-      - release-notes.md
+      - topic: release-notes.md
+        navtitle: Release notes
   - navgroup:
       id: tutorial
       topics:
@@ -34,89 +37,134 @@ toc:
   - navgroup:
       id: howto
       topics:
-      - configure-dns-instance.md
-      - retrieve-instance-id.md
-      - dns-zones.md
-      - permitted-networks.md
-      - dns-records.md
-      - private-endpoint.md
+      - topic: configure-dns-instance.md
+        navtitle: Setting up your instance
+      - topic: retrieve-instance-id.md
+        navtitle: Retrieving your instance ID
+      - topic: dns-zones.md
+        navtitle: Managing DNS zones
+      - topic: permitted-networks.md
+        navtitle: Managing permitted networks
+      - topic: dns-records.md
+        navtitle: Managing DNS records
+      - topic: private-endpoint.md
+        navtitle: Integrating with Virtual Private Endpoint for VPC
       - topicgroup:
           label: Global load balancers
           topics:
-          - glb.md
+          - topic: glb.md
+            navtitle: Working with global load balancers
       - topicgroup:
           label: Custom resolvers
           topics:
-          - custom-resolver.md
+          - topic: custom-resolver.md
+            navtitle: Working with custom resolvers
           - topicgroup:
               label: Creating and managing custom resolvers
               topics:
-              - cr-add.md
-              - cr-update.md
-              - cr-details.md
-              - cr-delete.md
+              - topic: cr-add.md
+                navtitle: Configuring a custom resolver
+              - topic: cr-update.md
+                navtitle: Updating a custom resolver
+              - topic: cr-details.md
+                navtitle: Viewing custom resolver details
+              - topic: cr-delete.md
+                navtitle: Deleting a custom resolver
           - topicgroup:
               label: Creating and managing resolver locations
               topics:
-              - cr-add-res-loc.md
-              - cr-res-loc-update.md
-              - cr-res-loc-delete.md
+              - topic: cr-add-res-loc.md
+                navtitle: Adding custom resolver locations
+              - topic: cr-res-loc-update.md
+                navtitle: Updating custom resolver locations
+              - topic: cr-res-loc-delete.md
+                navtitle: Deleting custom resolver locations
           - topicgroup:
               label: Creating and managing custom resolver forwarding rules
               topics:
-              - cr-create-fwd-rules.md
-              - cr-update-fwd-rules.md
-              - cr-details-fwd-rules.md
-              - cr-delete-fwd-rules.md
+              - topic: cr-create-fwd-rules.md
+                navtitle: Adding forwarding rules
+              - topic: cr-update-fwd-rules.md
+                navtitle: Updating forwarding rules
+              - topic: cr-details-fwd-rules.md
+                navtitle: Viewing forwarding rule details
+              - topic: cr-delete-fwd-rules.md
+                navtitle: Deleting forwarding rules
           - topicgroup:
               label: Creating and managing secondary zones
               topics:
-              - secondary-zones.md
-              - sec-zone-create.md
-              - sec-zone-edit.md
-              - sec-zone-delete.md
-          - custom-resolver-use-cases.md
-      - output-dns-config.md
-      - wildcard-support.md
-      - cname-support.md
+              - topic: secondary-zones.md
+                navtitle: Understanding secondary zones
+              - topic: sec-zone-create.md
+                navtitle: Creating a secondary zone
+              - topic: sec-zone-edit.md
+                navtitle: Editing a secondary zone
+              - topic: sec-zone-delete.md
+                navtitle: Deleting a secondary zone
+          - topic: custom-resolver-use-cases.md
+            navtitle: Custom resolver use cases
+      - topic: output-dns-config.md
+        navtitle: Exporting your configuration
+      - topic: wildcard-support.md
+        navtitle: Working with wildcard records
+      - topic: cname-support.md
+        navtitle: Working with CNAME records
       - topicgroup:
           label: Cross-account access
           topics:
-          - cross-account-about.md
+          - topic: cross-account-about.md
+            navtitle: Sharing DNS zones across accounts
           - topicgroup:
               label: Creating and managing linked zones
               topics:
-              - create-linked-zone.md
-              - update-linked-zone.md
-              - list-details-linked-zones.md
-              - delete-linked-zone.md
+              - topic: create-linked-zone.md
+                navtitle: Creating a linked zone
+              - topic: update-linked-zone.md
+                navtitle: Updating a linked zone
+              - topic: list-details-linked-zones.md
+                navtitle: Listing and viewing linked zones
+              - topic: delete-linked-zone.md
+                navtitle: Deleting a linked zone
           - topicgroup:
               label: Managing permitted networks in linked zones
               topics:
-              - cross-acc-add-perm-net.md
-              - cross-acc-remove-perm-net.md
-              - list-details-perm-nets.md
+              - topic: cross-acc-add-perm-net.md
+                navtitle: Adding a permitted network
+              - topic: cross-acc-remove-perm-net.md
+                navtitle: Removing a permitted network
+              - topic: list-details-perm-nets.md
+                navtitle: Listing and viewing permitted networks
           - topicgroup:
               label: Managing access requests
               topics:
-              - update-access-req.md
-              - list-details-access-req.md
+              - topic: update-access-req.md
+                navtitle: Updating an access request
+              - topic: list-details-access-req.md
+                navtitle: Listing and viewing access requests
       - topicgroup:
           label: Observability
           topics:
-          - at_events.md
+          - topic: at_events.md
+            navtitle: Activity tracking events
           - logging.md
           - platform-metrics.md
       - topicgroup:
           label: Enhancing security
           topics:
-          - iam.md
-          - architecture-workload-isolation.md
-          - service-connection.md
-          - data-security.md
-          - cbr.md
-          - vpe.md
-      - terraform.md
+          - topic: iam.md
+            navtitle: Managing IAM access
+          - topic: architecture-workload-isolation.md
+            navtitle: Architecture and workload isolation
+          - topic: service-connection.md
+            navtitle: Securing your connection
+          - topic: data-security.md
+            navtitle: Securing your data
+          - topic: cbr.md
+            navtitle: Protecting with context-based restrictions
+          - topic: vpe.md
+            navtitle: Using virtual private endpoints
+      - topic: terraform.md
+        navtitle: Setting up Terraform
   - navgroup:
       id: reference
       topics:
@@ -140,11 +188,16 @@ toc:
       - link:
           label: Terraform reference
           href: https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs/resources/dns_custom_resolver
-      - backup-data.md
-      - service-dependency.md
-      - ha-dr.md
-      - data-portability.md
-      - responsibilities.md
+      - topic: backup-data.md
+        navtitle: Backing up and restoring data
+      - topic: service-dependency.md
+        navtitle: Understanding service dependencies
+      - topic: ha-dr.md
+        navtitle: High availability and disaster recovery
+      - topic: data-portability.md
+        navtitle: Understanding data portability
+      - topic: responsibilities.md
+        navtitle: Understanding your responsibilities
   - navgroup:
       id: help
       topics:
@@ -152,21 +205,36 @@ toc:
           id: faq
           label: FAQ
           topics:
-          - faq.md
+          - topic: faq.md
+            navtitle: FAQ
       - topicgroup:
           label: Troubleshooting
           topics:
-          - ts-nxdomain.md
-          - ts-permitted-network.md
-          - ts-origin-down.md
-          - ts-delete-subnet.md
-          - ts-delete-instance.md
-          - ts-pool-critical.md
-          - ts-cse-enabled.md
-          - ts-cr-dns-view.md
-          - ts-cr-sz-not-available.md
-          - ts-create-har.md
-          - ts-cluster-dns-service-ip.md
-      - known-limitations.md
-      - quotas.md
-      - getting-help.md
+          - topic: ts-nxdomain.md
+            navtitle: Why did I get an NXDOMAIN error?
+          - topic: ts-permitted-network.md
+            navtitle: Why can't I add a permitted network?
+          - topic: ts-origin-down.md
+            navtitle: Why is my origin status down?
+          - topic: ts-delete-subnet.md
+            navtitle: Why can't I delete my subnet?
+          - topic: ts-delete-instance.md
+            navtitle: Why can't I delete my instance?
+          - topic: ts-pool-critical.md
+            navtitle: Why is my origin pool degraded or critical?
+          - topic: ts-cse-enabled.md
+            navtitle: Why can't I add a VPC as a permitted network?
+          - topic: ts-cr-dns-view.md
+            navtitle: Why is my custom resolver DNS view not working?
+          - topic: ts-cr-sz-not-available.md
+            navtitle: Why are my secondary zone records unavailable?
+          - topic: ts-create-har.md
+            navtitle: How do I generate a HAR file?
+          - topic: ts-cluster-dns-service-ip.md
+            navtitle: How do I confirm my OpenShift DNS service IP?
+      - topic: known-limitations.md
+        navtitle: Known issues and limitations
+      - topic: quotas.md
+        navtitle: Quotas and service limits
+      - topic: getting-help.md
+        navtitle: Getting help and support

@@ -1,7 +1,7 @@
 ---
 
 copyright:
-  years: 2022, 2025
+  years: 2022, 2026
 lastupdated: "2025-05-08"
 
 keywords: HAR files, HAR, HTTP Archive
@@ -14,12 +14,14 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# How do I generate a HAR file?
+# How do I generate a HAR file to troubleshoot {{site.data.keyword.dns_short}}?
 {: #generate-har-files}
 {: troubleshoot}
 
-When troubleshooting {{site.data.keyword.dns_full_notm}}, it can be helpful to generate an HTTP Archive (HAR) file. The HAR file is a record of all web browser requests including the request and response headers, the body content, and the page load time.
+Learn how to generate an HTTP Archive (HAR) file in Firefox, Chrome, or Safari to send to Support when you troubleshoot {{site.data.keyword.dns_full}}.
 {: shortdesc}
+
+A HAR file is a record of all web browser requests, including the request and response headers, the body content, and the page load time.
 
 You have an issue using DNS Services and need to generate a HAR file for Support.
 {: tsCauses}

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-04"
 
 keywords: dns-svcs, DNS Services, Private DNS, dns support script, dns backup script
 
@@ -12,10 +12,13 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Exporting your {{site.data.keyword.dns_short}} configuration
+# Exporting your {{site.data.keyword.dns_full_notm}} configuration
 {: #writing-dns-svcs-config-to-file}
 
-This section describes how to run a script to copy your {{site.data.keyword.dns_full}} instance configuration. The example script writes the following information to a file.
+Run a script to export your {{site.data.keyword.dns_full}} instance configuration, including zones, resource records, and permitted networks, to a file.
+{: shortdesc}
+
+The example script writes the following information to a file.
 
 * The specified instance itself.
 * Custom resolvers in the instance.

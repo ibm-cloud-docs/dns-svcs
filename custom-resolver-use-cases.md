@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-08-07"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Custom resolvers use cases
+# Custom resolver use cases in {{site.data.keyword.dns_full_notm}}
 {: #custom-resolvers-use-case}
 
-{{site.data.keyword.dns_full}} provides custom resolvers as a service that offers the ability to customize the zone resolving rules for different hostnames. The custom resolver feature offers fine-grained control of name resolution and forwarding of DNS Queries to and from on-premises DNS resolvers.
+Explore {{site.data.keyword.dns_full}} custom resolver use cases, including DNS resolution for on-premises and VPN clients, forwarding rules, and secondary zones.
 {: shortdesc}
+
+{{site.data.keyword.dns_full}} provides custom resolvers as a service that offers the ability to customize the zone resolving rules for different hostnames. The custom resolver feature offers fine-grained control of name resolution and forwarding of DNS Queries to and from on-premises DNS resolvers.
 
 In this example scenario, financial data is in the on-premises instance and you manage this data access under the DNS zone `fin.example.com`, which is managed by your on-premises DNS servers. Your applications that are running in the IBM Cloud VPC must access financial data with hostnames under this DNS zone.
 

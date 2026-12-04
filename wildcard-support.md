@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-07-16"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: wildcard records
 
@@ -12,8 +12,11 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Working with wildcard records
+# Working with wildcard DNS records in {{site.data.keyword.dns_full_notm}}
 {: #what-are-wildcard-records}
+
+Learn about the format, usage, and limitations of wildcard DNS records in {{site.data.keyword.dns_full}}, and find out how to manage them.
+{: shortdesc}
 
 A wildcard DNS record helps match non-existent domain names within a particular DNS Zone. Wildcard domain names always contain an asterisk label, which is the `*` character only. In order for a domain name to be considered a wildcard domain name, the asterisk label must be the lowest (or first) label. An asterisk in any other place is not treated as a wildcard.
 

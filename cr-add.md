@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-08-17"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring a custom resolver
+# Configuring a custom resolver in {{site.data.keyword.dns_full_notm}}
 {: #ui-create-cr}
 
-You can add a custom resolver in {{site.data.keyword.dns_full}} by using the UI, CLI, or API.
+Learn how to add a custom resolver in {{site.data.keyword.dns_full}} by using the UI, CLI, or API, and configure at least two subnets for high availability.
 {: shortdesc}
 
 ## Creating a custom resolver in the console

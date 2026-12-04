@@ -1,7 +1,7 @@
 ---
 copyright:
-  years: 2019, 2025
-lastupdated: "2025-06-03"
+  years: 2019, 2026
+lastupdated: "2026-12-04"
 
 keywords: dns-svcs, DNS Services, Private DNS
 
@@ -14,8 +14,10 @@ subcollection: dns-svcs
 # Getting started with {{site.data.keyword.dns_full_notm}}
 {: #getting-started}
 
-{{site.data.keyword.dns_full}} provides private DNS to Virtual Private Cloud (VPC) users. Private DNS zones are resolvable only on {{site.data.keyword.cloud_notm}}, and only from explicitly [permitted networks](/docs/dns-svcs?topic=dns-svcs-dns-concepts#permitted-networks) in an account. To get started, create a {{site.data.keyword.dns_short}} instance using the {{site.data.keyword.cloud_notm}} console.
+Learn how to create a {{site.data.keyword.dns_full}} instance, add a private DNS zone and resource records, and add a VPC as a permitted network to resolve names.
 {: shortdesc}
+
+{{site.data.keyword.dns_full}} provides private DNS to Virtual Private Cloud (VPC) users. Private DNS zones are resolvable only on {{site.data.keyword.cloud_notm}}, and only from explicitly [permitted networks](/docs/dns-svcs?topic=dns-svcs-dns-concepts#permitted-networks) in an account.
 
 ## Before you begin
 {: #before-you-begin-getting-started}

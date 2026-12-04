@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Updating an access request
+# Updating an access request in {{site.data.keyword.dns_full_notm}}
 {: #update-access-req}
 
-As the owner of the account the access request comes to, you can update the properties of an access request by using the UI, CLI, or API.
+Learn how to update the properties of an access request for your linked zone in {{site.data.keyword.dns_full}} by using the UI, CLI, or API, as the account owner.
 {: shortdesc}
 
 The following table describes the actions you can take as the account owner.

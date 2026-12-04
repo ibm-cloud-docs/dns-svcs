@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-08-17"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About {{site.data.keyword.dns_short}}
+# Understanding {{site.data.keyword.dns_full_notm}} and private DNS zones
 {: #about-dns-services}
 
-To better understand {{site.data.keyword.dns_full}}, it helps to know more about DNS in general.
+Learn about {{site.data.keyword.dns_full}}, including private DNS zones, resource records, and DNS name resolution within the {{site.data.keyword.cloud_notm}} private network.
 {: shortdesc}
 
 ## DNS overview

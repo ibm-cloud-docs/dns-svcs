@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up your {{site.data.keyword.dns_short}} instance
+# Setting up your {{site.data.keyword.dns_full_notm}} instance
 {: #setting-up-your-dns-instance}
 
-Set up an {{site.data.keyword.dns_full}} instance, DNS zones, permitted networks, and resource records by using the UI or API.
+Learn how to set up a {{site.data.keyword.dns_full}} instance, create DNS zones, add resource records, and configure permitted networks by using the UI or API.
 {: shortdesc}
 
 ## Creating a {{site.data.keyword.dns_short}} instance in the console

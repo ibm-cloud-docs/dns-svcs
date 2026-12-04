@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2023
-lastupdated: "2023-02-02"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,13 +12,15 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why did I get an NXDOMAIN error on name resolution?
+# Why did I get an NXDOMAIN error in {{site.data.keyword.dns_short}}?
 {: #troubleshoot-nxdomain}
 {: troubleshoot}
 {: support}
 
-You tried to perform a domain name resolution, but it didn't work. Your response can vary depending on whether the domain name resolution is the first query attempt, or across multiple query attempts.
+Resolve NXDOMAIN errors that occur during domain name resolution in {{site.data.keyword.dns_full}}, including errors that involve custom resolvers and DNS setup.
 {: shortdesc}
+
+The error response can vary depending on whether the domain name resolution is the first query attempt, or across multiple query attempts.
 
 ## NXDOMAIN error on the first query
 {: #first-query}
@@ -54,4 +56,3 @@ Avoid caching a negative DNS response in the resolver for that query before the 
 
 * Add the DNS resource record that is associated with the queried name _before_ the applications make that first DNS query.
 * Add the DNS resource record that is associated with the queried name, then wait until the negative cache entry on the custom resolver expires. Resume DNS queries, and maintain access to resource records for that DNS name.
-

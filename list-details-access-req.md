@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2022, 2025
-lastupdated: "2025-05-08"
+  years: 2022, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Listing and getting details of access requests
+# Listing and viewing access requests in {{site.data.keyword.dns_short}}
 {: #list-access-req}
 
-List all access requests and get the details of an access request in your linked zone by using the UI, CLI, or API.
+Learn how to list all access requests and view the details of an access request for your linked zone in {{site.data.keyword.dns_full}} by using the UI, CLI, or API.
 {: shortdesc}
 
 ## Listing all access requests in the console

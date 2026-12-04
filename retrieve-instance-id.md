@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-04"
 
 keywords: instance ID, instance GUID, get instance ID, get instance GUID, instance ID API, instance ID CLI
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Retrieving your instance ID
+# Retrieving your {{site.data.keyword.dns_full_notm}} instance ID
 {: #retrieve-instance-ID}
 
-Retrieve your instance ID by using the UI, CLI, or API.
+Learn how to retrieve the unique ID of your {{site.data.keyword.dns_full}} instance by using the UI, CLI, or API. Follow the steps for your preferred interface.
 {: shortdesc}
 
 You can target an individual {{site.data.keyword.dns_full}} service instance for operations by including its unique identifier, or instance ID, in API requests to the service.

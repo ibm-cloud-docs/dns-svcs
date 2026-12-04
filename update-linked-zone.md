@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2022, 2025
-lastupdated: "2025-05-08"
+  years: 2022, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Updating a linked zone
+# Updating a linked zone in {{site.data.keyword.dns_full_notm}}
 {: #update-linked-zone}
 
-Update the properties of a linked zone by using the UI, CLI, or API.
+Learn how to update the properties of a linked zone in {{site.data.keyword.dns_full}} by using the UI, CLI, or API. Follow the steps for your preferred interface.
 {: shortdesc}
 
 ## Updating a linked zone in the console

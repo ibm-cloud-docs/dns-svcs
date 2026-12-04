@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2025-01-30"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,12 +12,12 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why is my custom resolver DNS view not working?
+# Why is my custom resolver DNS view not working in {{site.data.keyword.dns_short}}?
 {: #troubleshoot-dns-view}
 {: troubleshoot}
 {: support}
 
-You tried to use a DNS view, but it didn't work.
+Learn how to resolve a custom resolver DNS view that does not work in {{site.data.keyword.dns_full}} by checking the view expression and the source IP of queries.
 {: shortdesc}
 
 A custom resolver that has a forwarding rule with a DNS view configured is not forwarding or resolving a DNS query properly.

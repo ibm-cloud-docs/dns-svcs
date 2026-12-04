@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2025
-lastupdated: "2025-11-26"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deleting a custom resolver
+# Deleting a custom resolver in {{site.data.keyword.dns_full_notm}}
 {: #cr-delete}
 
-You can delete a custom resolver in {{site.data.keyword.dns_full}} by using the UI, CLI, or API.
+Learn how to delete a custom resolver in {{site.data.keyword.dns_full}} by using the UI, CLI, or API. Follow the steps for your preferred interface.
 {: shortdesc}
 
 ## Deleting a custom resolver in the console

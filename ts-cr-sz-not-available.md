@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2025-01-30"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,12 +12,12 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why are my custom resolver secondary zone records not available in the custom resolver location?
+# Why are my custom resolver secondary zone records unavailable?
 {: #troubleshoot-cr-sz-records-not-in-cr}
 {: troubleshoot}
 {: support}
 
-You tried to query a custom resolver's secondary zone records, but it doesn't respond.
+Learn how to resolve unavailable secondary zone records in a {{site.data.keyword.dns_full}} custom resolver by checking your on-premises DNS server configuration.
 {: shortdesc}
 
 A custom resolver that has a secondary zone configured is not responding to DNS queries for the configured zone.

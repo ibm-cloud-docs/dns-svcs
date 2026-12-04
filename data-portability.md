@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2026-11-09"
+  years: 2024, 2026
+lastupdated: "2026-12-04"
 
 keywords: DNS Services
 
@@ -12,11 +12,13 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding data portability for DNS Services
+# Understanding data portability for {{site.data.keyword.dns_full_notm}}
 {: #data-portability}
 
-[Data Portability](#x2113280){: term} involves a set of tools and procedures that enable customers to export the digital artifacts that are needed to implement similar workload and data processing on different service providers or on-premises software. It includes procedures for copying and storing the service customer content, including the related configuration that is used by the service to store and process the data, on the customer's own location.
+Learn about data portability for {{site.data.keyword.dns_full}}, including your responsibilities, export procedures, exported data formats, and data ownership.
 {: shortdesc}
+
+[Data Portability](#x2113280){: term} involves a set of tools and procedures that enable customers to export the digital artifacts that are needed to implement similar workload and data processing on different service providers or on-premises software. It includes procedures for copying and storing the service customer content, including the related configuration that is used by the service to store and process the data, on the customer's own location.
 
 ## Responsibilities
 {: #data-portability-responsibilities}

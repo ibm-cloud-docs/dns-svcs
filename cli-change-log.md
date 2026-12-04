@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-09-23"
+lastupdated: "2026-12-04"
 
 keywords: change log for dns services cli, updates to cli
 
@@ -16,7 +16,7 @@ subcollection: dns-svcs
 # {{site.data.keyword.dns_short}} CLI change log
 {: #cli-change-log}
 
-In this change log, you can learn about the latest changes, improvements, and updates for the {{site.data.keyword.dns_short}} CLI.
+Learn about the latest changes, improvements, and bug fixes for the {{site.data.keyword.dns_full}} CLI plug-in, including new features in each version.
 {: shortdesc}
 
 ## Version 0.8.7

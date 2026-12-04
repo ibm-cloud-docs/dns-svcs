@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2025
-lastupdated: "2025-06-03"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Viewing details of custom resolver forwarding rules
+# Viewing custom resolver forwarding rules in {{site.data.keyword.dns_full_notm}}
 {: #cr-fwd-rules-detail}
 
-You view details of a single custom resolver forwarding rule and view a list of all custom resolver forwarding rules in {{site.data.keyword.dns_full}} by using the UI, CLI, or API.
+Learn how to view the details of a custom resolver forwarding rule and list all forwarding rules in {{site.data.keyword.dns_full}} by using the UI, CLI, or API.
 {: shortdesc}
 
 ## Viewing custom resolver forwarding rules in the console

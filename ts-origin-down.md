@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-07-16"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,12 +12,12 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why is my origin status down?
+# Why is my origin status down in {{site.data.keyword.dns_full_notm}}?
 {: #troubleshoot-origin-down}
 {: troubleshoot}
 {: support}
 
-You checked the status of your origin, and it's down.
+Learn how to resolve an origin status of down in {{site.data.keyword.dns_full}}, including health check, security group, and application issues.
 {: shortdesc}
 
 Your origin status is `down`. It might be for one or more of the following reasons.

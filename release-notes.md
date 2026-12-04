@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -15,10 +15,10 @@ content-type: release-note
 {{site.data.keyword.attribute-definition-list}}
 
 
-# Release notes for {{site.data.keyword.dns_short}}
+# Release notes for {{site.data.keyword.dns_full_notm}}
 {: #release-notes}
 
-Use these release notes to learn about the latest updates to {{site.data.keyword.dns_full}} that are grouped by date.
+Review release notes for {{site.data.keyword.dns_full}}, grouped by date, to learn about new features, supported regions, and other updates.
 {: shortdesc}
 
 ## 17 September 2026

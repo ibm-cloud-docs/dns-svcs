@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2022, 2025
-lastupdated: "2025-02-21"
+  years: 2022, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding secondary zones
+# Understanding secondary zones in {{site.data.keyword.dns_full_notm}}
 {: #sec-zones-about}
 
-A secondary zone is a read-only copy of the primary DNS zone. Instead of getting information from local files, secondary zones receive pertinent information from a primary server in a communication process known as a zone transfer.
+Learn how secondary zones in {{site.data.keyword.dns_full}} keep a read-only copy of a primary DNS zone by using zone transfers, and how to configure them.
 {: shortdesc}
+
+Instead of getting information from local files, a secondary zone receives pertinent information from a primary server in a communication process known as a zone transfer.
 
 With secondary zones, you can duplicate records from your on-premises DNS server to your DNS Services custom resolver. The custom resolver gives fine-grain control of name resolution and also enables forwarding DNS queries to and from on-premises DNS servers. You can make DNS queries for transferred zones within your VPC and receive the same records as if the query was made to your on-premises DNS server.
 

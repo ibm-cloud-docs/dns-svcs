@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-03-04"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,12 +12,12 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# How do I confirm my DNS Service IP for OpenShift/ROKS clusters?
+# How do I confirm my DNS service IP for OpenShift and ROKS?
 {: #troubleshoot-check-cluster-dns-service-ip}
 {: troubleshoot}
 {: support}
 
-You need to confirm the cluster DNS Service IP.
+Learn how to confirm the cluster DNS service IP for OpenShift and ROKS clusters by checking the DNS operator and node-resolver configurations.
 {: shortdesc}
 
 A custom resolver that has a secondary zone configured is not responding to DNS queries for the configured zone.

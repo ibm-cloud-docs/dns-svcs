@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Activity tracking events for {{site.data.keyword.dns_short}}
+# Activity tracking events for {{site.data.keyword.dns_full_notm}}
 {: #at_events}
 
-{{site.data.keyword.cloud_notm}} services, such as {{site.data.keyword.dns_short}}, generate activity tracking events.
+Learn about the activity tracking events that {{site.data.keyword.dns_full}} generates for zones, resource records, permitted networks, load balancers, and resolvers.
 {: shortdesc}
 
 Activity tracking events report on activities that change the state of a service in {{site.data.keyword.cloud_notm}}. You can use the events to investigate abnormal activity and critical actions and to comply with regulatory audit requirements.

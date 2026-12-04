@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ for DNS Services
+# FAQ for {{site.data.keyword.dns_full_notm}}
 {: #frequently-asked-questions}
 
-Have a question about {{site.data.keyword.dns_full}}? Review frequently asked questions, which provide answers to provisioning concerns, pricing, and other common inquiries.
+Find answers to frequently asked questions about {{site.data.keyword.dns_full}}, including pricing, provisioning, DNS zones, records, and custom resolvers.
 {: shortdesc}
 
 ## Pricing FAQ for DNS Services

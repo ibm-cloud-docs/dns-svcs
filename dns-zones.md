@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-08-17"
+lastupdated: "2026-12-04"
 
 keywords: restricted zones
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing DNS zones
+# Managing DNS zones in {{site.data.keyword.dns_full_notm}}
 {: #managing-dns-zones}
 
-Manage DNS zones by using the UI, CLI, or API.
+Learn how to create, edit, list, and delete DNS zones in {{site.data.keyword.dns_full}} by using the UI, CLI, or API. Review restricted zone names.
 {: shortdesc}
 
 You must have an {{site.data.keyword.dns_full}} instance before managing DNS zones. Refer to [Create a {{site.data.keyword.dns_short}} instance](/docs/dns-svcs?topic=dns-svcs-getting-started#step-1-create-dns-services-instance) for more information.
