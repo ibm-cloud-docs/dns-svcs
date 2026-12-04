@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2025
-lastupdated: "2025-06-03"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Updating a custom resolver
+# Updating a custom resolver in {{site.data.keyword.dns_full_notm}}
 {: #update-cr}
 
-You can update custom resolvers in {{site.data.keyword.dns_full}} by using the UI, CLI, or API.
+Learn how to update a custom resolver in {{site.data.keyword.dns_full}} by using the UI, CLI, or API. Follow the steps for your preferred interface.
 {: shortdesc}
 
 ## Updating a custom resolver in the console

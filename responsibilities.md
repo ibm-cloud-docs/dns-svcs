@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-03-21"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: responsibilities, ha, high availability, disaster recovery
 
@@ -15,8 +15,10 @@ subcollection: dns-svcs
 # Understanding your responsibilities when using {{site.data.keyword.dns_full_notm}}
 {: #responsibilities-dns-svcs}
 
-Learn about the management responsibilities and terms and conditions that you have when you use {{site.data.keyword.dns_full}}. For a high-level view of the service types in {{site.data.keyword.Bluemix}} and the breakdown of responsibilities between the customer and {{site.data.keyword.IBM_notm}} for each type, see [Shared responsibilities for {{site.data.keyword.cloud_notm}} offerings](/docs/overview?topic=overview-shared-responsibilities).
+Learn about the management responsibilities and terms and conditions that you and {{site.data.keyword.IBM_notm}} have when you use {{site.data.keyword.dns_full}}.
 {: shortdesc}
+
+For a high-level view of the service types in {{site.data.keyword.Bluemix}} and the breakdown of responsibilities between the customer and {{site.data.keyword.IBM_notm}} for each type, see [Shared responsibilities for {{site.data.keyword.cloud_notm}} offerings](/docs/overview?topic=overview-shared-responsibilities).
 
 Review the following sections for the specific responsibilities for you and for {{site.data.keyword.IBM_notm}} when you use {{site.data.keyword.dns_short}}. For the overall terms of use, see [{{site.data.keyword.cloud_notm}} Terms of Use](/docs/overview?topic=overview-terms).
 

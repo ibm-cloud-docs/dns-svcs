@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2022
-lastupdated: "2022-04-20"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -11,11 +11,13 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Backing up and restoring data
+# Backing up and restoring {{site.data.keyword.dns_full_notm}} data
 {: #backup-restore}
 
-DNS Services takes daily backups. You can take your own backups, if needed. For IBM and customer responsibilities related to High Availability and Disaster Recovery, refer to [Understanding your responsibilities when using {{site.data.keyword.dns_full_notm}}](/docs/dns-svcs?topic=dns-svcs-responsibilities-dns-svcs#responsibilities-dns-svcs).
+Learn how {{site.data.keyword.dns_full}} backs up your data daily, and how to restore a deleted service instance within the seven-day data retention period.
 {: shortdesc}
+
+You can also take your own backups, if needed. For IBM and customer responsibilities related to High Availability and Disaster Recovery, refer to [Understanding your responsibilities when using {{site.data.keyword.dns_full_notm}}](/docs/dns-svcs?topic=dns-svcs-responsibilities-dns-svcs#responsibilities-dns-svcs).
 
 ## Backing up {{site.data.keyword.dns_short}} data
 {: #backup-data}

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2019, 2025
-lastupdated: "2025-04-15"
+  years: 2019, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Known issues and limitations
+# Known issues and limitations of {{site.data.keyword.dns_full_notm}}
 {: #limitations-known-issues}
 
-This section details some of the limitations and known issues of {{site.data.keyword.dns_short}}.
+Review the known issues and limitations of {{site.data.keyword.dns_full}}, including zone naming restrictions, resolver caching, and custom resolver behavior.
 {: shortdesc}
 
 * Resolvers cache permitted network details for a zone. The TTL for these cached details is typically 1 hour.

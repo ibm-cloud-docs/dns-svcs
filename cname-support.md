@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2022
-lastupdated: "2022-11-04"
+  years: 2022, 2026
+lastupdated: "2026-12-04"
 
 keywords: cname records
 
@@ -12,8 +12,11 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Working with CNAME records
+# Working with CNAME records in {{site.data.keyword.dns_full_notm}}
 {: #what-are-cname-records}
+
+Learn how CNAME records work in {{site.data.keyword.dns_full}}, review their limitations, such as slower resolution of long CNAME chains, and how to manage them.
+{: shortdesc}
 
 A Canonical Name record (CNAME), is a record that points to another domain address rather than an IP address. A CNAME record points to another DNS record which, in turn, points to an A record which points to an IP address. Then, if the IP address ever changes, you only have to record the change in one place within the network.
 

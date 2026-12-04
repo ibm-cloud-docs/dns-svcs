@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2019, 2025
-lastupdated: "2025-06-03"
+  years: 2019, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing permitted networks
+# Managing permitted networks in {{site.data.keyword.dns_full_notm}}
 {: #managing-permitted-networks}
 
-Manage permitted networks for your {{site.data.keyword.dns_full}} instance by using the UI, CLI, or API.
+Learn how to add, list, and remove permitted networks in {{site.data.keyword.dns_full}} by using the UI, CLI, or API to control which VPCs can access your DNS zones.
 {: shortdesc}
 
 ## Adding permitted networks in the console

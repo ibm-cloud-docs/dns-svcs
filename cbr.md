@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-04"
 
 keywords: context-based restrictions for dns services
 
@@ -15,9 +15,10 @@ subcollection: dns-svcs
 # Protecting {{site.data.keyword.dns_short}} resources with context-based restrictions
 {: #cbr}
 
-You can protect {{site.data.keyword.dns_short}} resources with context-based restrictions by using the UI, CLI, or API.
-Context-based restrictions give account owners and administrators the ability to define and enforce access restrictions for {{site.data.keyword.cloud}} resources based on the context of access requests. Access to {{site.data.keyword.dns_full_notm}} resources can be controlled with context-based restrictions and identity and access management (IAM) policies.
+Learn how to protect {{site.data.keyword.dns_full}} resources by using context-based restriction network zones and rules that add access control to IAM policies.
 {: shortdesc}
+
+You can protect {{site.data.keyword.dns_short}} resources with context-based restrictions by using the UI, CLI, or API. Context-based restrictions give account owners and administrators the ability to define and enforce access restrictions for {{site.data.keyword.cloud}} resources based on the context of access requests. Access to {{site.data.keyword.dns_full_notm}} resources can be controlled with context-based restrictions and identity and access management (IAM) policies.
 
 These restrictions work with traditional IAM policies, which are based on identity, to provide an extra layer of protection. Unlike IAM policies, context-based restrictions don't assign access. Context-based restrictions check that an access request comes from an allowed context that you configure. Since both IAM access and context-based restrictions enforce access, context-based restrictions offer protection even in the face of compromised or mismanaged credentials. For more information, see [What are context-based restrictions](/docs/secure-enterprise?topic=secure-enterprise-context-restrictions-whatis).
 

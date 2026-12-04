@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-08-17"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Adding custom resolver forwarding rules
+# Adding custom resolver forwarding rules in {{site.data.keyword.dns_full_notm}}
 {: #cr-fwd-rules-add}
 
-Use forwarding rules to configure where to forward DNS queries for resolution by using the UI, CLI, or API.
+Learn how to add forwarding rules to a custom resolver in {{site.data.keyword.dns_full}} to direct DNS queries to specific DNS resolvers by using the UI, CLI, or API.
 {: shortdesc}
 
 Forwarding rules are configurations that you can set up to direct DNS queries to specific DNS resolvers. Two required parameters and two optional parameters need to be provided to setup a forwarding rule. At least one of the optional parameters needs to be configured:

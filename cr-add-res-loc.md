@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2025
-lastupdated: "2025-06-03"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Adding custom resolver locations
+# Adding custom resolver locations in {{site.data.keyword.dns_full_notm}}
 {: #cr-res-loc-add}
 
-The task of the resolver location instance is to provide DNS resolver functions based on the forwarding rules that you configure. Add resolver locations to manage where your custom resolver deploys by using the UI, CLI, or API.
+Learn how to add custom resolver locations in {{site.data.keyword.dns_full}} by using the UI, CLI, or API to control where your custom resolver deploys.
 {: shortdesc}
+
+The task of the resolver location instance is to provide DNS resolver functions based on the forwarding rules that you configure.
 
 ## Custom resolver address propagation
 {: #custom-resolver-address-propagation}

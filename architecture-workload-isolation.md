@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2025
-lastupdated: "2025-06-03"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: architecture, workload isolation
 
@@ -12,8 +12,11 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About {{site.data.keyword.dns_short}} architecture and workload isolation
+# Learning about {{site.data.keyword.dns_short}} architecture and workload isolation
 {: #architecture-workload-isolation}
+
+Learn how {{site.data.keyword.dns_full}} isolates customer data and workloads, including data isolation and the deployment model of the service.
+{: shortdesc}
 
 Review the following sample architecture for {{site.data.keyword.dns_full}} to learn about different isolation levels so that you can choose the solution that best meets your needs.
 

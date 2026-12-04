@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2022, 2025
-lastupdated: "2025-05-08"
+  years: 2022, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating a linked zone
+# Creating a linked zone in {{site.data.keyword.dns_full_notm}}
 {: #create-linked-zone}
 
-Create a linked zone from your DNS Services instance to a DNS zone in another account by using the UI, CLI, or API.
+Learn how to create a linked zone from your {{site.data.keyword.dns_full}} instance to a DNS zone in another {{site.data.keyword.cloud_notm}} account by using the UI, CLI, or API.
 {: shortdesc}
 
 The following table shows the possible states your linked zone might be in as the access request progresses.

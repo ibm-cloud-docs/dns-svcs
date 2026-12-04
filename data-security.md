@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020
-lastupdated: "2020-07-21"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: data encryption in dns services, data storage for dns services, bring your own keys for dns services, BYOK for dns services, key management for dns services, key encryption for dns services, personal data in dns services, data deletion for dns services, data in dns services, data security in dns services
 
@@ -11,10 +11,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Securing your data in {{site.data.keyword.dns_short}}
+# Securing your data in {{site.data.keyword.dns_full_notm}}
 {: #mng-data}
 
-To ensure that you can securely manage your data when you use {{site.data.keyword.dns_full}}, it is important to know exactly what data is stored and encrypted and how you can delete any stored personal data.
+Learn what data {{site.data.keyword.dns_full}} stores and encrypts, and how to delete any stored personal data, so that you can manage your data securely.
 {: shortdesc}
 
 ## How your data is stored and encrypted in {{site.data.keyword.dns_short}}

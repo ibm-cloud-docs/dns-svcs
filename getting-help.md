@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting help and support for {{site.data.keyword.dns_short}}
+# Getting help and support for {{site.data.keyword.dns_full_notm}}
 {: #gettinghelp}
 
-If you experience an issue or have questions when using {{site.data.keyword.dns_full}}, you can use the following resources before you open a support case.
+Find resources to resolve issues with {{site.data.keyword.dns_full}}, including FAQs, troubleshooting topics, the status page, and support cases.
 {: shortdesc}
 
 * Troubleshoot with {{site.data.keyword.paver_full}}{: external}. {{site.data.keyword.paver}} is an embedded AI operator that understands your account context, creates a resolution plan, and executes changes on your behalf, while always requiring your approval before touching your live environment.

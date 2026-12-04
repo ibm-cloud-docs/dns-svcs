@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-08-17"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deleting custom resolver locations
+# Deleting custom resolver locations in {{site.data.keyword.dns_full_notm}}
 {: #cr-res-loc-delete}
 
-You can delete custom resolver locations in {{site.data.keyword.dns_full}} by using the UI, CLI, or API.
+Learn how to delete custom resolver locations in {{site.data.keyword.dns_full}} by using the UI, CLI, or API. Follow the steps for your preferred interface.
 {: shortdesc}
 
 ## Deleting a resolver location in the console

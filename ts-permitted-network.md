@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-07-16"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,12 +12,12 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why can't I add a permitted network?
+# Why can't I add a permitted network in {{site.data.keyword.dns_full_notm}}?
 {: #troubleshoot-add-permitted-network}
 {: troubleshoot}
 {: support}
 
-You tried to add a permitted network, and couldn't.
+Unable to add a permitted network in {{site.data.keyword.dns_full}}? Learn how to resolve the issue by making sure that each zone and network combination is unique.
 {: shortdesc}
 
 You are unable to add a permitted network.

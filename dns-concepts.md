@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2019, 2024
-lastupdated: "2024-07-16"
+  years: 2019, 2026
+lastupdated: "2026-12-04"
 
 keywords: permitted networks
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding DNS concepts
+# Understanding DNS concepts for {{site.data.keyword.dns_full_notm}}
 {: #dns-concepts}
 
-This document contains some concepts and definitions that are related to the internet's domain name system (DNS) and how it affects your usage of {{site.data.keyword.dns_full}}.
+Learn key DNS concepts and definitions that apply to {{site.data.keyword.dns_full}}, including DNS zones, permitted networks, and resource record types.
 {: shortdesc}
 
 

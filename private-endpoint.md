@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Integrating with Virtual Private Endpoint for VPC
+# Integrating {{site.data.keyword.dns_short}} with Virtual Private Endpoint for VPC
 {: #vpe-for-dns-svcs}
 
-You can integrate with Virtual Private Endpoint for VPC by using the CLI, API, SDK, or Terraform.
+Learn how to integrate {{site.data.keyword.dns_full}} with Virtual Private Endpoint for VPC by using the CLI, API, SDK, or Terraform for private connections.
 {: shortdesc}
 
 {{site.data.keyword.cloud}} Virtual Private Endpoint (VPE) for VPC enables you to connect to supported {{site.data.keyword.cloud_notm}} services from your VPC network by using IP addresses of your choosing, allocated from a subnet within your VPC. A {{site.data.keyword.dns_short}} VPE allows you to communicate with the control plane of {{site.data.keyword.dns_short}}.

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2022, 2025
-lastupdated: "2025-05-08"
+  years: 2022, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Listing and getting details of a linked zone
+# Listing and viewing linked zone details in {{site.data.keyword.dns_short}}
 {: #list-linked-zone}
 
-List all linked zones and get the details of a linked zone by using the UI, CLI, or API.
+Learn how to list all linked zones and view the details of a linked zone in {{site.data.keyword.dns_full}} by using the UI, CLI, or API.
 {: shortdesc}
 
 ## Listing a linked zone in the console

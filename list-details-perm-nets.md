@@ -1,7 +1,7 @@
 ---
 
 copyright:
-  years: 2022
+  years: 2022, 2026
 lastupdated: "2022-06-24"
 
 keywords:
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Listing and getting details of permitted networks
+# Listing and viewing permitted networks in {{site.data.keyword.dns_full_notm}}
 {: #list-perm-nets}
 
-List all permitted networks and get the details of a permitted network in your linked zone by using the UI, CLI, or API.
+Learn how to list permitted networks and view the details of a permitted network in your linked zone in {{site.data.keyword.dns_full}} by using the UI, CLI, or API.
 {: shortdesc}
 
 ## Getting the details of a permitted network in the console

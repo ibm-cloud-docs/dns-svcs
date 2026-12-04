@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2022
-lastupdated: "2022-06-24"
+  years: 2022, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding cross-account access
+# Sharing DNS zones across accounts in {{site.data.keyword.dns_full_notm}}
 {: #cross-account-about}
 
-Securely share DNS zones between IBM cloud accounts by enabling cross-account access.
+Use cross-account access in {{site.data.keyword.dns_full}} to share private DNS zones between {{site.data.keyword.cloud_notm}} accounts. Only VPCs associated with a zone can access its data.
 {: shortdesc}
 
 With cross-account access, you can have DNS zones and resource records information that are completely private. Only VPCs that are associated with the DNS zone are able to access the data over a private network on IBM Cloud. The DNS zone and records cannot be publicly accessed from the internet.
@@ -58,4 +58,3 @@ Because the production unit needs access to the database, it must be able to res
 1. Creates a linked zone in instance `Private DNS-1`
 1. Waits for the cross-account access request approval from the administrator of account `A`
 1. After the request is approved, adds VPCs from account `B` as permitted networks in account `A`
-

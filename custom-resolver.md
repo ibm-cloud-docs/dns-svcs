@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-08-07"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Working with custom resolvers
+# Working with custom resolvers in {{site.data.keyword.dns_full_notm}}
 {: #custom-resolver}
 
-A private DNS custom resolver extends {{site.data.keyword.dns_full}}'s capability to meet the needs of a hybrid cloud environment by enabling resolution of the {{site.data.keyword.cloud_notm}} VPC hostnames from on-premises DNS resolvers and enables the resolution of on-premises hostnames from the {{site.data.keyword.cloud_notm}}.
+Extend {{site.data.keyword.dns_full}} with custom resolvers to resolve {{site.data.keyword.cloud_notm}} VPC hostnames from on-premises DNS resolvers and on-premises hostnames from {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
 
 Key features of the custom resolver:

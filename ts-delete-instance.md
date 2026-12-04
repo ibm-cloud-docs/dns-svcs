@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023
-lastupdated: "2023-04-06"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,12 +12,12 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why can't I delete my {{site.data.keyword.dns_short}} instance?
+# Why can't I delete my {{site.data.keyword.dns_full_notm}} instance?
 {: #troubleshoot-delete-instance}
 {: troubleshoot}
 {: support}
 
-You attempted to delete your {{site.data.keyword.dns_short}} instance, but received an error.
+Learn how to resolve an error when you delete a {{site.data.keyword.dns_full}} instance because permitted networks still exist in a zone of the instance.
 {: shortdesc}
 
 You received an error when you tried to delete your {{site.data.keyword.dns_short}} instance. It might be for the following reason.

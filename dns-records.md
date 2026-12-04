@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-08-17"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing DNS records
+# Managing DNS records in {{site.data.keyword.dns_full_notm}}
 {: #managing-dns-records}
 
-DNS records make the connection between human-readable names and IP addresses. We cover how to manage DNS records in the following sections. Manage DNS records by using the UI, CLI, or API.
+Learn how to add, update, delete, import, and export DNS records in {{site.data.keyword.dns_full}} by using the UI, CLI, or API. Review the supported DNS record types.
 {: shortdesc}
+
+DNS records make the connection between human-readable names and IP addresses.
 
 ## Adding DNS records in the console
 {: #adding-dns-records}

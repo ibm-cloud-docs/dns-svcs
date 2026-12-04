@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-09-22"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,13 +12,13 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Working with global load balancers
+# Working with global load balancers in {{site.data.keyword.dns_full_notm}}
 {: #global-load-balancers}
 
-{{site.data.keyword.dns_full}} provides global load balancing as a service that offers you high availability and geographical distribution of your traffic, based on the health of your origin servers and the geographical region where the user request originates.
+Learn how to use global load balancers in {{site.data.keyword.dns_full}} to distribute traffic across origins based on origin health and the location of the requester.
 {: shortdesc}
 
-For example, in a DNS zone `example.com`, a DNS hostname of `api.example.com` is created as a global load balancer. The hostname `api.example.com` can resolve to different IP addresses based on the location of the requester and the health of the origins. If any or all of the origins (based on policy) are not available in one region, then healthy origins from different regions are returned in response to the DNS query. This ensures a high degree of availability of the hostname `api.example.com`. It also ensures that the load is geographically distributed among different origins and routed regionally.
+In a DNS zone `example.com`, a DNS hostname of `api.example.com` is created as a global load balancer. The hostname `api.example.com` can resolve to different IP addresses based on the location of the requester and the health of the origins. If any or all of the origins (based on policy) are not available in one region, then healthy origins from different regions are returned in response to the DNS query. This ensures a high degree of availability of the hostname `api.example.com`. It also ensures that the load is geographically distributed among different origins and routed regionally.
 
 ## Global load balancers limitations
 {: #glb-ki}

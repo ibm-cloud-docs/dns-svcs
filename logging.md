@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-07"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Logging for {{site.data.keyword.dns_short}}
+# Logging for {{site.data.keyword.dns_full_notm}}
 {: #logging}
 
-{{site.data.keyword.cloud_notm}} services, such as {{site.data.keyword.dns_short}}, generate platform logs that you can use to investigate abnormal activity and critical actions in your account, and troubleshoot problems.
+Use {{site.data.keyword.dns_full}} platform logs to investigate abnormal activity and troubleshoot problems, and learn how to route and view them in {{site.data.keyword.logs_full_notm}}.
 {: shortdesc}
 
 You can use {{site.data.keyword.logs_routing_full_notm}}, a platform service, to route platform logs in your account to a destination of your choice by configuring a tenant that defines where platform logs are sent. For more information, see [About Logs Routing](/docs/logs-router?topic=logs-router-about).
@@ -102,6 +102,9 @@ The following three types of platform logs are generated for DNS services:
 
 `custom_resolver_event` 
 :   Logs are created when there is critical activity regarding custom resolvers. Activities such as create and delete events for custom resolver locations and status updates of the locations all fall under this category. Learn more about [working with custom resolvers](/docs/dns-svcs?topic=dns-svcs-custom-resolver).
+
+`zones_per_vpc_limit_event`
+:   Logs are created when a VPC is added to 70% or more of the maximum number of DNS zones that a VPC can be added to in an instance. With the default limit of 5000 zones, the logs start at 3500 zones. A log is created for each request to add the VPC to a zone while the VPC is at or above 70% of the limit, including the request that is rejected when the limit is reached. The log message contains the VPC, the number of zones the VPC is added to, the maximum, and the percentage. Learn more about [limits](/docs/dns-svcs?topic=dns-svcs-about-dns-services&interface=ui#limits).
 
 ## Viewing logs
 {: #log-viewing}

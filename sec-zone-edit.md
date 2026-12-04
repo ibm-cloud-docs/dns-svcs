@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Editing a secondary zone
+# Editing a secondary zone in {{site.data.keyword.dns_full_notm}}
 {: #edit-secondary-zone}
 
-Edit a secondary zone by using the UI, CLI, or API.
+Learn how to edit a secondary zone in {{site.data.keyword.dns_full}} by using the UI, CLI, or API. Follow the steps for your preferred interface.
 {: shortdesc}
 
 ## Editing a secondary zone in the console

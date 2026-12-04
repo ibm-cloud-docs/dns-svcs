@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021, 2025
-lastupdated: "2025-06-05"
+  years: 2021, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Updating custom resolver forwarding rules
+# Updating custom resolver forwarding rules in {{site.data.keyword.dns_short}}
 {: #cr-fwd-rules-update}
 
-You can update custom resolver forwarding rules in {{site.data.keyword.dns_full}} by using the UI, CLI, or API.
+Learn how to update custom resolver forwarding rules in {{site.data.keyword.dns_full}} by using the UI, CLI, or API to change how DNS queries are resolved.
 {: shortdesc}
 
 Changing the Default rule might cause issues with DNS query resolution in VPCs that have virtual private endpoints, IKS clusters, ROKS clusters, or defined private DNS zones.

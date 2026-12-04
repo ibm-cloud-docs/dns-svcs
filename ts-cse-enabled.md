@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-07-16"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -13,12 +13,12 @@ subcollection: dns-svcs
 {{site.data.keyword.attribute-definition-list}}
 
 
-# Why did I get an error when adding a permitted network to a VPC?
+# Why can't I add a VPC as a permitted network in {{site.data.keyword.dns_short}}?
 {: #troubleshoot-cse-enabled}
 {: troubleshoot}
 {: support}
 
-You tried to add a permitted network, but got an error that the VPC does not have Cloud Service Endpoint (CSE) enabled.
+Learn how to resolve the error that occurs when you add a VPC as a permitted network in {{site.data.keyword.dns_full}} and the VPC lacks cloud service endpoints (CSE).
 {: shortdesc}
 
 You are unable to add a permitted network to a VPC.

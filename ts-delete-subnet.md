@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,12 +12,12 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why can't I delete my Subnet?
+# Why can't I delete my subnet in {{site.data.keyword.dns_full_notm}}?
 {: #troubleshoot-delete-subnet}
 {: troubleshoot}
 {: support}
 
-You attempted to delete your subnet, and received an error.
+Learn how to resolve a subnet deletion error in {{site.data.keyword.dns_full}} by removing the health check configuration that is associated with your origin pool.
 {: shortdesc}
 
 The following error message appeared when you attempted to delete a subnet:

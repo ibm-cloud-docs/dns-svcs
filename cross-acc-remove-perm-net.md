@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: dns-svcs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Removing a permitted network from a linked zone
+# Removing a permitted network from a linked zone in {{site.data.keyword.dns_short}}
 {: #remove-permit-network-linked}
 
-Remove a permitted network from your linked zone by using the UI, CLI, or API.
+Learn how to remove a permitted network from a linked zone in {{site.data.keyword.dns_full}} by using the UI, CLI, or API. Follow the steps for your preferred interface.
 {: shortdesc}
 
 ## Removing a permitted network in the console
