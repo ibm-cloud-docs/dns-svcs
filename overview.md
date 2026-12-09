@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-09"
 
 keywords:
 
@@ -77,7 +77,7 @@ If the name resolution request for `www.example.com` originated from a client in
 |----|-----------|
 |DNS zones |10 per service instance|
 |DNS records| 3500 per DNS zone|
-|Permitted networks| 10 per DNS zone|
+|Permitted networks| 10 per DNS zone \n 5000 zones permitted per VPC |
 |Global load balancers| 25 per DNS zone|
 |DNS queries per second| 1000 per availability zone|
 {: caption="DNS Services limitations" caption-side="bottom"}
